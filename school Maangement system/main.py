@@ -147,32 +147,35 @@ class Teacher(Person):
          print("Teacher not found!")
 
 
+def main():
 
+    teacher = Teacher()
 
-teacher = Teacher()
+    student = Student()
 
-student = Student()
+    print(
+          "press 1 to Regiter Student\n"
+          "press 2 to Register Teacher\n"
+          "press 3 to Add Grade\n"
+          "press 4 to view Student Details\n"
+          "press 5 to view Teacher Details")
 
-print(
-      "press 1 to Regiter Student\n"
-      "press 2 to Register Teacher\n"
-      "press 3 to Add Grade\n"
-      "press 4 to view Student Details\n"
-      "press 5 to view Teacher Details")
-  
-choice = int(input("Enter your choice: "))
+    choice = int(input("Enter your choice: "))
 
-if choice == 1:
-    student.register()
+    if choice == 1:
+        student.register()
 
-elif choice == 2:
-   teacher.register()
+    elif choice == 2:
+       teacher.register()
 
-elif choice == 3:
-   student.add_grade()
+    elif choice == 3:
+       student.add_grade()
 
-elif choice == 4:
-   student.view_details()
+    elif choice == 4:
+       student.view_details()
 
-elif choice == 5:
-   teacher.view_details()
+    elif choice == 5:
+       teacher.view_details()
+
+if __name__ == "__main__":
+    main()
