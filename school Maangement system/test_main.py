@@ -37,3 +37,9 @@ def test_student_register(monkeypatch):
     assert data["students"][0]["age"] == 21
     assert data["students"][0]["email"] == "aditya@gmail.com"
     assert data["students"][0]["roll_no"] == "101"
+
+
+def teacher_register():
+    teacher = Teacher()
+
+    
