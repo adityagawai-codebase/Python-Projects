@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "amount": 500.0,
+        "category": "Food",
+        "description": "luch",
+        "date": "2026-12-30",
+        "payment_method": "upi"
+    }
+]
